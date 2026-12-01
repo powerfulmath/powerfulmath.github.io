@@ -14,20 +14,22 @@ html, body {
 	padding:  0;
 	margin: 0;
 	font-size: 18px;
-	font-family: 'Tahoma', sans-serif; 
+	font-family: 'Lexend','Roboto', Arial, sans-serif; 
 	/* font-family: "Times New Roman", Times, serif; */
+  background-color: #dddddd;
 }
 
 h1, h2, h3, h4, h5, h6 {
 	/* font-family: Arial, Helvetica, sans-serif; 'Atkinson Hyperlegible',*/
-	font-family: 'Tahoma',  sans-serif;
+	font-family: 'Lexend','Roboto', Arial,  sans-serif;
 	quotes: "\201C" "\201D" "\2018" "\2019";
 	padding-top: 20px;
 }
 
 a {
 	text-decoration: none;
-	color: DeepSkyBlue;
+ 	color: #00274C;
+
 }
 
 p {
@@ -73,11 +75,12 @@ img{
 }
 
 .content h1 {
-	font-family: "century gothic", "avant garde", arial, helvetica, sans-serif;
+	font-family: 'Lexend',"Roboto", "century gothic", "avant garde", arial, helvetica, sans-serif;
 	font-size: 1.75em;
-	font-weight: 100;
+	font-weight: 300;
 	text-align: center;
 	margin-bottom: 1em;
+  color: #000a20;
 }
 
 .content h2, .content h3 {
@@ -87,7 +90,8 @@ img{
 
 .content h2 {
 	font-size: 1.5em;
-	color: DeepSkyBlue;
+	color: #00274C;
+;
 }
 
 .content h3 {
@@ -121,7 +125,7 @@ img{
 .content table.border,  .content table.noborder {
 	display: inline;
 	margin-right: .5em;
-	margin-bottom: .5em
+	margin-bottom:.5em;
 }
 
 .border tr, .border th, .border td {
@@ -140,6 +144,10 @@ img{
 
 .content ol li  {
 	margin-bottom: 1.5em;
+}
+
+.content ul li  {
+	margin-bottom: 0.3em;
 }
 
 .content ol ol {
