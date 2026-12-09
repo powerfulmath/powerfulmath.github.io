@@ -4,7 +4,7 @@
     <title>Debian Start Page</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+    
     <style>
       body {
         background-color: #111111;
@@ -57,6 +57,24 @@
       a {
         color: gray;
       }
+      
+      input[type=text],textarea {
+        border: 1px solid #ddd;
+        border-radius: .25rem;
+        padding: .5rem;
+        -webkit-appearance: none;
+      }
+
+      button {
+        background: darkgreen;
+        border: 1px solid darkgreen;
+        border-radius: 6px;
+        box-shadow: rgba(20,40,20,.2) 0 2px 8px 0;
+        color: white;
+        font-size: 1rem;
+        padding: .5em .875em;
+      }
+      
   </style>
   </head>
   <body>
@@ -66,7 +84,7 @@
         <td><a href="https://duckduckgo.com"><img src="https://duckduckgo.com/favicon.ico" alt=""><br>Search</a></td>
         <td><a href="https://canvas.flint.umich.edu"><img src="https://canvas.flint.umich.edu/favicon.ico" alt=""><br>Canvas</a></td>
         <td><a href="https://drive.google.com"><img src="https://drive.google.com/favicon.ico" alt=""><br>Google Drive</a></td>
-        <td><a href="https://gmail.com"><img src="https://ssl.gstatic.com/ui/v1/icons/mail/images/favicon_gmail_2026_v2.ico" alt="" width="30"><br>GMail</a></td>
+        <td><a href="https://gmail.com"><img src="https://ssl.gstatic.com/ui/v1/icons/mail/images/favicon_gmail_2026_v2.icoo" alt=""><br>GMail</a></td>
       </tr>
       <tr>
         <td><a href="https://myopenmath.com"><img src="https://myopenmath.com/favicon.ico" alt=""><br>myOpenMath</a></td>
@@ -75,6 +93,13 @@
         <td><a href="https://strava.com"><img src="https://strava.com/favicon.ico" alt=""><br>Strava</a></td>
       </tr>
     </table>
+    <p></p>
+    <form method="get" id="ddgSearch" action="https://duckduckgo.com/">
+      <input type="hidden" name="sites" value=""/>
+      <input type="hidden" name="kt" value="p"/>
+      <input type="text" name="q" placeholder="Search Duck Duck Go…" aria-label="Search  on DuckDuckGo"/>
+      <button type="submit">Search</button>
+  </form>    
   </body>
 </html>
   
