@@ -11,9 +11,11 @@
         color: darkred;
         padding: 20px;
       }
+
       h1 {
         font-family: Arial, Helvetica, sans-serif;
       }
+      
       table {
         font-family: Arial, Helvetica, sans-serif;
         border-collapse: collapse;
@@ -64,6 +66,7 @@
         border-radius: .25rem;
         padding: .5rem;
         -webkit-appearance: none;
+		    width: 340px;
       }
 
       button {
@@ -75,31 +78,64 @@
         font-size: 1rem;
         padding: .5em .875em;
       }
+
+      .center {
+		    display: flex;
+		    justify-content: center;
+		    align-items: center;
+		    height: 100px;
+		    border: none; 
+	    }
       
   </style>
   </head>
   <body>
-    <h1>Debian Start Page</h1>
+    <h1 class="center">Debian Start Page</h1>
     <table>
       <tr>
-        <td><a href="https://duckduckgo.com"><img src="https://duckduckgo.com/favicon.ico" alt=""><br>Search</a></td>
-        <td><a href="https://canvas.flint.umich.edu"><img src="https://canvas.flint.umich.edu/favicon.ico" alt="" width="30"><br>Canvas</a></td>
-        <td><a href="https://drive.google.com"><img src="https://drive.google.com/favicon.ico" alt=""><br>Google Drive</a></td>
-        <td><a href="https://gmail.com"><img src="https://ssl.gstatic.com/ui/v1/icons/mail/images/favicon_gmail_2026_v2.ico" alt="" width="30"><br>GMail</a></td>
+        <td><a href="https://duckduckgo.com">
+            <img src="https://duckduckgo.com/favicon.ico" alt="">
+            <br>Search</a></td>
+        <td><a href="https://canvas.flint.umich.edu">
+            <img src="https://canvas.flint.umich.edu/favicon.ico" alt="" width="30">
+            <br>Canvas</a></td>
+        <td><a href="https://drive.google.com">
+            <img src="https://drive.google.com/favicon.ico" alt="">
+            <br>Google Drive</a></td>
       </tr>
       <tr>
-        <td><a href="https://myopenmath.com"><img src="https://myopenmath.com/favicon.ico" alt=""><br>myOpenMath</a></td>
-        <td><a href="https://ohm.lumenlearning.com/index.php"><img src="https://ohm.lumenlearning.com/favicon.ico" alt=""><br>OHM</a></td>
-        <td><a href="https://desmos.com/calculator"><img src="https://desmos.com/favicon.ico" alt=""><br>Desmos</a></td>
-        <td><a href="https://strava.com"><img src="https://strava.com/favicon.ico" alt=""><br>Strava</a></td>
+        <td><a href="https://gmail.com">
+            <img src="https://ssl.gstatic.com/ui/v1/icons/mail/images/favicon_gmail_2026_v2.ico" 
+                alt="" width="30">
+            <br>GMail</a></td>
+        <td><a href="https://myopenmath.com">
+            <img src="https://myopenmath.com/favicon.ico" alt="">
+            <br>myOpenMath</a></td>
+        <td><a href="https://ohm.lumenlearning.com/index.php">
+            <img src="https://ohm.lumenlearning.com/favicon.ico" alt="">
+            <br>OHM</a></td>
+      </tr>
+      <tr>
+        <td><a href="https://desmos.com/calculator">
+            <img src="https://desmos.com/favicon.ico" alt="" width="30">
+            <br>Desmos</a></td>
+        <td><a href="https://strava.com">
+            <img src="https://strava.com/favicon.ico" alt="" width="30">
+            <br>Strava</a></td>
+		<td><a href="https://teachquill.com/markdown-to-html">
+			<img src="https://teachquill.com/favicon.ico" alt="" width="30">
+			<br>MD to HTML</a>
       </tr>
     </table>
     <p></p>
+	<div class="center">
     <form method="get" id="ddgSearch" action="https://duckduckgo.com/">
       <input type="hidden" name="sites" value=""/>
       <input type="hidden" name="kt" value="p"/>
-      <input type="text" name="q" placeholder="Search Duck Duck Go…" aria-label="Search  on DuckDuckGo"/>
+      <input type="text" name="q" placeholder="Search Duck Duck Go . . ." 
+            aria-label="Search  on DuckDuckGo"/>
       <button type="submit">Search</button>
+	</div>
   </form>    
   </body>
 </html>
